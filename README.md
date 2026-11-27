@@ -6,6 +6,28 @@ My Champfolio は、League of Legends のチャンピオン情報を自分用に
 - タグやビルド、対策メモを保存
 - LoL クライアントと連携してチャンピオン選択や試合中の情報を表示
 
+## Key Features
+
+### First-Time Setup
+
+![First-Time Setup](初回.jpg)
+
+### Main Screen
+
+![Main Screen](最初の画面.jpg)
+
+### Champion Details
+
+![Champion Details](詳細ページ.jpg)
+
+### Skill Information
+
+![Skill Information](スキルページ.jpg)
+
+### League Client Integration
+
+![League Client Integration](LOL連携.jpg)
+
 ## ダウンロード
 
 Windows 向け試用版は[リリースページ](https://github.com/tom470/tom470.github.io/releases)からダウンロードできます。
