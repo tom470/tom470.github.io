@@ -8,7 +8,7 @@ My Champfolio は、League of Legends のチャンピオン情報を自分用に
 
 ## ダウンロード
 
-試用版の公開を準備中です。[リリースページ](https://github.com/tom470/tom470.github.io/releases)から配布予定です。
+Windows 向け試用版は[リリースページ](https://github.com/tom470/tom470.github.io/releases)からダウンロードできます。
 
 ## About
 
