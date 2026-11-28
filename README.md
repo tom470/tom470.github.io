@@ -28,6 +28,10 @@ My Champfolio は、League of Legends のチャンピオン情報を自分用に
 
 ![League Client Integration](LOL連携.jpg)
 
+### ADD BLOCKER options are only for development
+
+![ADD BLOCKER options ](add_blockについて.jpg)
+
 ## ダウンロード
 
 Windows 向け試用版は[リリースページ](https://github.com/tom470/tom470.github.io/releases)からダウンロードできます。
