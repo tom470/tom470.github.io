@@ -4,7 +4,7 @@ My Champfolio は、League of Legends のチャンピオン情報を自分用に
 
 - チャンピオンのティア表を作成
 - タグやビルド、対策メモを保存
-- LoL クライアントと連携してチャンピオン選択や試合中の情報を表示
+- LoL クライアントと連携してチャンピオン選択状況を表示
 
 ## Key Features (temporary)
 
